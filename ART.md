@@ -1,0 +1,15 @@
+# PulseAI 頭條插畫
+
+使用內建 ImageGen 生成，WebP 轉檔供網頁使用。均為示意圖。
+
+## public/art/helium.webp
+
+Ultrawide 2.45:1 landscape editorial artwork, a premium technology magazine cover background for a feature on Gemini, no text. On the RIGHT at x=77%, y=49% a single bold, large floating sculptural four-point concave diamond sparkle (the exact simple Gemini four-point star silhouette, symmetrical curving in on all four sides), made of solid translucent prismatic optical glass with beautifully beveled rounded edges, at a slight 3/4 tilt. It is the only object and occupies 66 percent of frame HEIGHT. Intense refracting glints in bright ice blue, lilac, iridescent violet, a tiny thread of coral pink. Background is deep midnight navy fading into brilliant saturated cobalt, ultramarine and lavender glowing in the lower right. Trails of hundreds of very fine long silky filaments of light sweep in graceful waves below and behind the star from the bottom middle out to the right, atmospheric fine dust, subtle grain. Art direction refined high-end hardware launch, macro studio shot, cinematic depth. The entire LEFT 50% is very dark midnight blue calm spacious negative space, a smooth soft navy gradient for white copy to be added later. Seamless image edge to edge. No letters, no symbols besides the one glass star, no planets, no graphics, no writing or watermark.
+
+## public/art/voice.webp
+
+Ultrawide 2.45:1 landscape hero image, polished high-end conceptual 3D art for an editorial story on AI speech and full duplex digital audio. Against a near black midnight teal background, at 77 percent across the image on the RIGHT is a single simple extremely luminous 3D semitransparent glass orb made up of swirling mint and bright jade fine refractive strands of light with an intense white glint near its top. A long rippling mint audio waveform made of fine undulating sine waves passes through this beautiful orb, radiating to the right. Small glossy details. Deep emerald and teal. Orb diameter about 65% of image height. Refined premium studio art direction. The entire LEFT HALF is very dark muted teal black quiet negative space for text to be added later. No lettering, no typography, no text, no humans, no branding, no graphic overlays.
+
+## public/art/local.webp
+
+Ultrawide 2.45:1 landscape hero image, polished high-end conceptual 3D art for an editorial story on AI running on local hardware. On the RIGHT side at x=77%, y=47%, a floating stack of three ultra-thin copper and glass square GPU chips in an exploded diagram view, isometric perspective, highly detailed electronics and thousands of fine gold contacts, fine luminous orange light sandwiched between the layers and a dark onyx square die in the center. Tiny sparks of amber dust and threadlike orange etched circuit traces flow towards the central chips on a very dark background. Chic cinematic key lighting of warm amber. The whole sculpture takes up 70% of the image HEIGHT. Left 50% is VERY dark near black seamless negative space with a touch of burgundy, for text to be added later. Edge to edge. No lettering, no typography, no text, no humans, no branding, no graphic overlays.

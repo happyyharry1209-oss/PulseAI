@@ -1,0 +1,42 @@
+{
+  "name": "pulse-ai-daily",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server/index.ts --dev",
+    "start": "tsx server/index.ts",
+    "build": "tsc --noEmit && vite build",
+    "pages": "tsc --noEmit && vite build --mode pages --outDir pages-dist",
+    "sync": "tsx server/sync.ts",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource-variable/noto-sans-tc": "^5.3.2",
+    "@lobehub/icons-static-svg": "^1.107.0",
+    "express": "^5.1.0",
+    "fast-xml-parser": "^5.3.3",
+    "he": "^1.2.0",
+    "lucide-react": "^0.562.0",
+    "opencc-js": "^1.0.5",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "tsx": "^4.20.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/he": "^1.2.3",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "prettier": "3.6.2",
+    "sharp": "^0.34.5",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  },
+  "overrides": {
+    "postcss": "8.5.8"
+  }
+}
